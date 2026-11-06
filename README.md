@@ -80,6 +80,7 @@ Building a strong foundation in networking, system administration, and cloud inf
 ## 🚀 Projects
 | Project | Description | Tools |
 |---|---|---|
+| [Network Engineering Training Program](https://github.com/avishekpaudell/Codelivly_Training-Networking-) | 8-week hands-on network engineering training with 16 recorded classes and slides: OSI/TCP-IP, subnetting, VLAN, STP, OSPF, HSRP, DHCP, DNS, NAT, wireless, ACL, firewall and VPN | YouTube, GitHub, PowerPoint |
 | [Cisco Network Security Project](https://github.com/avishekpaudell/Cisco-Network-Security-Project) | Enterprise network with VLANs, OSPF, ACLs, NAT, GRE and Site-to-Site VPN | Cisco Packet Tracer, Cisco IOS |
 | [Cloud Infrastructure Projects](https://github.com/avishekpaudell/Cloud-Infrastructure-Projects) | Bare Metal Arch Linux Server Configuration & Docker Container Lifecycle Management — CLI only | Arch Linux, Docker, Nginx, MySQL, OpenSSH, VMware |
 | [ITN Labs & Final Projects](https://github.com/avishekpaudell/CCNA-Introduction-to-Networks-Labs-) | Hands-on CCNA labs and two projects builds — ACLs, IPv6/RIPng, Frame Relay WAN, VLSM subnetting, SSH hardening, port security | Cisco Packet Tracer, Cisco IOS |
