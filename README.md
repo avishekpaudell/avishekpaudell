@@ -70,7 +70,7 @@ Building a strong foundation in networking, system administration, and cloud inf
     </td>
     <td align="center" valign="middle">
       <a href="https://saarathiacademy.com.np/verify/CERT-83-07-5171" target="_blank">
-        <img src="https://1drv.ms/i/c/c3972d1087ca3985/IQA1b3rNIs1OR6L_8nyeP5j7AaNZFUzPwLH8WrFowb4vtRU?e=CslP0N" alt="Cybersecurity and VAPT Workshop Certificate - Saarathi Academy" width="260"/>
+        <img src="vapt-certificate.png" alt="Cybersecurity and VAPT Workshop Certificate - Saarathi Academy" width="260"/>
       </a>
     </td>
   </tr>
