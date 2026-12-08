@@ -69,13 +69,21 @@ Building a strong foundation in networking, system administration, and cloud inf
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="middle" colspan="3">
+      <a href="https://saarathiacademy.com.np/verify/CERT-83-07-5171" target="_blank">
+        <img src="YOUR_CYBERSECURITY_VAPT_CERTIFICATE_IMAGE_URL" alt="Cybersecurity and VAPT Certificate - Saarathi Academy" width="400"/>
+      </a>
+    </td>
+  </tr>
 </table>
 
 - **AWS Academy – Cloud Foundations** — Amazon Web Services, 2026
 - **CCNA: Introduction to Networks** — Cisco, 2026
 - **CCNA: Switching, Routing, and Wireless Essentials** — Cisco, 2026
+- **Cybersecurity and VAPT** — Saarathi Academy, 2026 · [Verify credential](https://saarathiacademy.com.np/verify/CERT-83-07-5171)
 
----  
+---
 
 ## 🚀 Projects
 | Project | Description | Tools |
