@@ -68,11 +68,9 @@ Building a strong foundation in networking, system administration, and cloud inf
         <img src="https://github.com/user-attachments/assets/736b65a0-57da-4ba7-8c11-8fa7538505bb" alt="CCNA: Switching, Routing, and Wireless Essentials Certificate" width="260"/>
       </a>
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" colspan="3">
+    <td align="center" valign="middle">
       <a href="https://saarathiacademy.com.np/verify/CERT-83-07-5171" target="_blank">
-        <img src="YOUR_CYBERSECURITY_VAPT_CERTIFICATE_IMAGE_URL" alt="Cybersecurity and VAPT Certificate - Saarathi Academy" width="400"/>
+        <img src="https://1drv.ms/i/c/c3972d1087ca3985/IQA1b3rNIs1OR6L_8nyeP5j7AaNZFUzPwLH8WrFowb4vtRU?e=CslP0N" alt="Cybersecurity and VAPT Workshop Certificate - Saarathi Academy" width="260"/>
       </a>
     </td>
   </tr>
@@ -81,7 +79,7 @@ Building a strong foundation in networking, system administration, and cloud inf
 - **AWS Academy – Cloud Foundations** — Amazon Web Services, 2026
 - **CCNA: Introduction to Networks** — Cisco, 2026
 - **CCNA: Switching, Routing, and Wireless Essentials** — Cisco, 2026
-- **Cybersecurity and VAPT** — Saarathi Academy, 2026 · [Verify credential](https://saarathiacademy.com.np/verify/CERT-83-07-5171)
+- **Cybersecurity and VAPT Workshop** — Saarathi Academy at ISMT College, 10 hours, 2026 · [Verify credential](https://saarathiacademy.com.np/verify/CERT-83-07-5171)
 
 ---
 
