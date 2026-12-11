@@ -79,7 +79,7 @@ Building a strong foundation in networking, system administration, and cloud inf
 - **AWS Academy – Cloud Foundations** — Amazon Web Services, 2026
 - **CCNA: Introduction to Networks** — Cisco, 2026
 - **CCNA: Switching, Routing, and Wireless Essentials** — Cisco, 2026
-- **Cybersecurity and VAPT Workshop** — Saarathi Academy at ISMT College, 10 hours, 2026 · [Verify credential](https://saarathiacademy.com.np/verify/CERT-83-07-5171)
+- **Cybersecurity and VAPT Workshop** — Saarathi Academy, 2026 ·
 
 ---
 
