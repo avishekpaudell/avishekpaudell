@@ -34,6 +34,10 @@ Building a strong foundation in networking, system administration, and cloud inf
 - Virtualization — VirtualBox, virtual machine setup and management
 - System Administration — managing and maintaining IT infrastructure
 
+**Monitoring**
+- Zabbix — SNMP and agent monitoring, discovery, web scenarios, network maps, alerting
+- Incident Handling — detecting, investigating and documenting problems
+
 **Security**
 - Network Security — Firewall rules, device hardening, IPSec
 - Cybersecurity Fundamentals — threats, vulnerabilities, security policies
