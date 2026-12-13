@@ -6,9 +6,18 @@ Building a strong foundation in networking, system administration, and cloud inf
 
 ---
 
-🔧 What I'm working with
+## 🔧 What I'm working with
 
-![Cisco](...) ![Linux](...) ![Windows](...) ![Networking](...) ![VirtualBox](...) ![AWS](...) ![Azure](...) ![Cybersecurity](...) ![IT Support](...) [![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?style=for-the-badge&logo=zabbix&logoColor=white)](https://github.com/avishekpaudell/noc-monitoring-stack)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-00599C?style=for-the-badge&logo=cloudflare&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+[![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?style=for-the-badge&logo=zabbix&logoColor=white)](https://github.com/avishekpaudell/noc-monitoring-stack)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white)
+![IT Support](https://img.shields.io/badge/IT%20Support-00B4D8?style=for-the-badge&logo=linode&logoColor=white)
 
 ---
 
